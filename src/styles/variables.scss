@@ -1,0 +1,51 @@
+// ─── Colors ───────────────────────────────────────────────────────────────────
+$color-dog:       #F5D5B3; // 米橘 — dog card background
+$color-cat:       #C8DDD8; // 鼠尾草綠 — cat card background
+$color-accent:    #D4DCB8; // 淡黃綠 — accent / third card
+$color-blue-gray: #CFDCE0; // 淡藍灰
+$color-neutral:   #8C8C8C; // 中性灰 — secondary text, icons
+$color-text:      #2D2D2D; // 深炭黑 — primary text
+$color-white:     #FFFFFF;
+
+$color-nav-dark:  #1A1A1A; // bottom nav dark variant background
+$color-border:    #E0E0E0; // input / card border
+$color-surface:   #F8F8F8; // light background surface
+
+// ─── Typography ───────────────────────────────────────────────────────────────
+$font-family-base: var(--font-geist-sans), Arial, sans-serif;
+
+$font-size-xs:   11px;
+$font-size-sm:   13px;
+$font-size-base: 15px;
+$font-size-md:   17px;
+$font-size-lg:   22px;
+$font-size-xl:   32px; // pet name display
+
+$font-weight-regular: 400;
+$font-weight-medium:  500;
+$font-weight-bold:    700;
+
+// ─── Spacing ──────────────────────────────────────────────────────────────────
+$space-1:  4px;
+$space-2:  8px;
+$space-3:  12px;
+$space-4:  16px;
+$space-5:  20px;
+$space-6:  24px;
+$space-8:  32px;
+$space-10: 40px;
+
+// ─── Border Radius ────────────────────────────────────────────────────────────
+$radius-sm:   8px;
+$radius-md:   12px;
+$radius-lg:   16px;
+$radius-xl:   24px;
+$radius-pill: 999px;
+
+// ─── Shadow ───────────────────────────────────────────────────────────────────
+$shadow-card: 0 2px 8px rgba(0, 0, 0, 0.08);
+$shadow-nav:  0 -2px 12px rgba(0, 0, 0, 0.06);
+
+// ─── Layout ───────────────────────────────────────────────────────────────────
+$mobile-max-width: 393px;
+$nav-height:       72px;
