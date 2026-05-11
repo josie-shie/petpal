@@ -1,0 +1,67 @@
+@use '../../styles/variables' as *;
+
+.nav {
+  position: fixed;
+  bottom: $space-4;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(calc(100% - #{$space-8}), calc(#{$mobile-max-width} - #{$space-8}));
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: $space-2;
+  border-radius: $radius-pill;
+  z-index: 100;
+
+  &.dark {
+    background-color: $color-nav-dark;
+
+    .tab {
+      color: rgba(255, 255, 255, 0.5);
+
+      &.active {
+        background-color: $color-accent;
+        color: $color-text;
+      }
+
+      &:not(.active):hover {
+        color: rgba(255, 255, 255, 0.8);
+      }
+    }
+  }
+
+  &.light {
+    background-color: $color-accent;
+
+    .tab {
+      color: rgba(45, 45, 45, 0.45);
+
+      &.active {
+        background-color: $color-nav-dark;
+        color: $color-white;
+      }
+
+      &:not(.active):hover {
+        color: rgba(45, 45, 45, 0.75);
+      }
+    }
+  }
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: $radius-pill;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+
+  svg {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+  }
+}
